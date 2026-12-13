@@ -35,4 +35,4 @@ Type 1 to add an expense, 2 to see your total, or 3 to quit.
 
 ## Author
 
-YOUR NAME
+Andile
